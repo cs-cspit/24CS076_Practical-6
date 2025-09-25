@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Registration</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: rgb(208, 219, 240);
+      font-family: Arial, sans-serif;
+    }
+
+    form {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 3px 3px rgb(153, 156, 175);
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      width: 320px;
+    }
+
+    h2 {
+      background-color: rgb(76, 111, 175);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 0;
+    }
+
+    label {
+      margin-top: 15px;
+    }
+
+    input, button {
+      margin-top: 8px;
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 20px;
+      background: rgb(76, 111, 175);
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: rgb(34, 102, 161);
+    }
+  </style>
+</head>
+
+<body>
+  <form action="submit.php" method="post">
+    <h2>User Registration</h2>
+
+    <label for="fullname">Full Name *</label>
+    <input type="text" name="fullname" required />
+
+    <label for="email">Email *</label>
+    <input type="email" name="email" required />
+
+    <label for="password">Password *</label>
+    <input type="password" name="password" required minlength="6" />
+
+    <label for="phone">Phone</label>
+    <input type="tel" name="phone" maxlength="10" placeholder="0123456789" />
+
+    <label for="dob">Date of Birth *</label>
+    <input type="date" name="dob" required />
+
+    <label>
+      <input type="checkbox" name="terms" required /> I agree to the Terms *
+    </label>
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+
+</html>
